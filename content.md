@@ -23,22 +23,22 @@
 - Personalvermittlung seit 2008
 - Spezialist für Gastronomie‑Personal & Eventlogistik
 - Telefon: +49 89 123 456 78
-- Email: info@persopro.de
+- Email: info@perso-pro.de
 
 ### Chanjayan Indirasenan (Teamleitung Service)
 - Fokus auf Mietobjekte
 - Telefon: +49 89 123 456 79
-- Email: info@persopro.de
+- Email: info@perso-pro.de
 
 ### Max Mustermann (Disposition & Recruiting)
 - Disposition & Recruiting 
 - Telefon: +49 89 123 456 80
-- Email: info@persopro.de
+- Email: info@perso-pro.de
 
 ## Kontaktdaten
 **Adresse:** Friedrich-Ebert-Straße 75-77, 42719 Solingen
 **Telefon:** +49 89 123 456 77
-**Email:** info@persopro.de
+**Email:** info@perso-pro.de
 **Öffnungszeiten:**
 - Mo-Fr: 9:00 - 18:00 Uhr
 - Sa: 10:00 - 14:00 Uhr (nach Vereinbarung)

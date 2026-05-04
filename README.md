@@ -78,7 +78,7 @@ npx http-server
 Adresse  
 Friedrich-Ebert-Straße 75-77, 42719 Solingen
 Tel: +49 89 123 456 77  
-E-Mail: info@persopro.de
+E-Mail: info@perso-pro.de
 
 ## 📜 Lizenz
 © 2025 PersoPro. Alle Rechte vorbehalten.
