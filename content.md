@@ -25,11 +25,6 @@
 - Telefon: +49 89 123 456 78
 - Email: info@perso-pro.de
 
-### Chanjayan Indirasenan (Teamleitung Service)
-- Fokus auf Mietobjekte
-- Telefon: +49 89 123 456 79
-- Email: info@perso-pro.de
-
 ### Max Mustermann (Disposition & Recruiting)
 - Disposition & Recruiting 
 - Telefon: +49 89 123 456 80
